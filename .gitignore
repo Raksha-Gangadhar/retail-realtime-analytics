@@ -1,0 +1,14 @@
+# Python / env
+__pycache__/
+*.pyc
+.venv/
+
+# VS Code
+.vscode/
+
+# Data files (not in git)
+data/*.csv
+data/*.db
+
+# Power BI temp
+*.pbix.autosave
